@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>منصة الشرح | الأستاذ رضا سلامة الرخ</title>
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="styles/video.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Header & Navbar -->
+    <header class="navbar">
+        <div class="logo">أ. رضا سلامة الرخ</div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="index.html">الرئيسية</a></li>
+                <li><a href="lessons.html" style="color: var(--secondary-color);">منصة الشرح</a></li>
+                <li><a href="assignments.html">الواجبات والتقييمات</a></li>
+                <li><a href="index.html#about">عن المعلم</a></li>
+            </ul>
+        </nav>
+        <a href="https://wa.me/201142553972" class="btn-whatsapp" target="_blank">
+            <i class="fab fa-whatsapp"></i> 01142553972
+        </a>
+    </header>
+
+    <main class="lessons-container" style="padding-top: 100px;">
+        <div class="video-section">
+            <h2 class="lesson-title">الدرس الأول: مقدمة في النحو العربي</h2>
+            
+            <!-- Protected Video Player -->
+            <div class="video-wrapper" id="custom-video-player">
+                <video id="main-video" controlsList="nodownload" disablePictureInPicture>
+                    <!-- Dummy Video source for testing -->
+                    <source src="assets/sample-lesson.mp4" type="video/mp4">
+                    متصفحك لا يدعم مشغل الفيديو.
+                </video>
+                
+                <!-- Custom Controls Overlay -->
+                <!-- A simple invisible overlay to catch right clicks can also be used if controls are removed -->
+                <div class="anti-theft-overlay"></div>
+                
+                <!-- Custom Control Bar -->
+                <div class="custom-controls">
+                    <button id="play-pause"><i class="fas fa-play"></i></button>
+                    <input type="range" id="progress-bar" value="0" min="0" max="100">
+                    <button class="fullscreen-btn"><i class="fas fa-expand"></i></button>
+                </div>
+            </div>
+
+            <div class="lesson-details">
+                <h3>وصف الدرس</h3>
+                <p>في هذا الدرس سنتعرف على أساسيات القواعد النحوية وكيفية بناء الجملة العربية بشكل صحيح. يرجى التركيز وإعادة مشاهدة الأمثلة في حال عدم فهمها.</p>
+            </div>
+        </div>
+
+        <div class="playlist-section">
+            <h3>قائمة الدروس</h3>
+            <ul class="playlist">
+                <li class="active"><i class="fas fa-play-circle"></i> الدرس الأول: مقدمة في النحو</li>
+                <li><i class="fas fa-lock"></i> الدرس الثاني: أقسام الكلمة</li>
+                <li><i class="fas fa-lock"></i> الدرس الثالث: الجملة الاسمية والفعلية</li>
+            </ul>
+        </div>
+    </main>
+
+    <script src="scripts/video-protection.js"></script>
+</body>
+</html>
